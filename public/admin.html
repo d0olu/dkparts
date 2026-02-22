@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DKParts — Админ-панель</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Админ-панель DKParts</h1>
+      <p>Вход по умолчанию: admin@dkparts.local / Admin123!ChangeMe</p>
+      <div class="row">
+        <input id="email" placeholder="Email" value="admin@dkparts.local" />
+        <input id="password" placeholder="Пароль" type="password" value="Admin123!ChangeMe" />
+        <button id="loginBtn">Войти</button>
+      </div>
+      <p id="authStatus"></p>
+    </section>
+
+    <section class="card" id="dashboard" style="display:none;">
+      <h2>Обзор</h2>
+      <pre id="overview"></pre>
+
+      <h3>Настройки наценки и поддержки</h3>
+      <div class="row">
+        <input id="markup" type="number" placeholder="Наценка %" />
+        <input id="supportEmail" placeholder="Email поддержки" />
+        <input id="supportPhone" placeholder="Телефон поддержки" />
+      </div>
+      <button id="saveSettingsBtn">Сохранить настройки</button>
+
+      <h3>Создать сотрудника</h3>
+      <div class="row">
+        <input id="newUserEmail" placeholder="Email" />
+        <input id="newUserPassword" placeholder="Пароль (минимум 8)" />
+        <select id="newUserRole">
+          <option value="support">Support</option>
+          <option value="manager">Manager</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <button id="createUserBtn">Создать пользователя</button>
+
+      <h3>Пользователи системы</h3>
+      <pre id="users"></pre>
+
+      <h3>Заказы</h3>
+      <pre id="orders"></pre>
+
+      <h3>Обращения в поддержку</h3>
+      <pre id="supportRequests"></pre>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
