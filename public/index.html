@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DKParts — Каталог автозапчастей</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>DKParts</h1>
+    <p>Заказ автозапчастей с актуальными ценами и остатками</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Каталог</h2>
+      <div class="row">
+        <input id="search" placeholder="Поиск по названию" />
+        <select id="supplierFilter">
+          <option value="">Все поставщики</option>
+          <option value="moskvorechie">Москворечье</option>
+          <option value="berg">Берг</option>
+        </select>
+        <button id="refreshBtn">Обновить</button>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Товар</th><th>Поставщик</th><th>Цена</th><th>Остаток</th><th></th></tr>
+        </thead>
+        <tbody id="catalogBody"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Оформление заказа</h2>
+      <form id="orderForm">
+        <div class="row"><input required id="customerName" placeholder="Ваше имя" /><input required id="customerPhone" placeholder="Телефон" /></div>
+        <div class="row"><input required id="city" placeholder="Город" /><input required id="address" placeholder="Адрес" /></div>
+        <textarea id="comment" placeholder="Комментарий"></textarea>
+        <h3>Корзина</h3>
+        <ul id="cartList"></ul>
+        <button type="submit">Заказать</button>
+      </form>
+      <p id="orderResult"></p>
+    </section>
+
+    <section class="card">
+      <h2>Служба поддержки</h2>
+      <form id="supportForm">
+        <div class="row">
+          <input id="supportName" required placeholder="Ваше имя" />
+          <input id="supportPhone" required placeholder="Телефон" />
+        </div>
+        <textarea id="supportMessage" required placeholder="Опишите проблему"></textarea>
+        <button type="submit">Отправить обращение</button>
+      </form>
+      <p id="supportResult"></p>
+    </section>
+
+    <section class="card">
+      <h2>Админ-панель</h2>
+      <p><a href="/admin.html">Перейти в административный кабинет</a></p>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
